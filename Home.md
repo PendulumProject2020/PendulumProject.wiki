@@ -1,1 +1,1 @@
-Welcome to the PendulumProject wiki!
+Welcome to the PendulumProject wiki.
