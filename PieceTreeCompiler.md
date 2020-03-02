@@ -13,7 +13,7 @@ The PieceTreeCompiler class carries out Piece Tree assembly in three steps:
 
 **ACTIVATE**: The PieceTreeCompiler iterates through the Piece projections on the Piece Tree. For each such Piece projection, the PieceTreeCompiler checks that all its dependent Piece subclasses have projections on the Piece Tree. This condition must be satisfied for all Piece projections on the Piece Tree.
 
-After all three steps have been completed successfully, the Piece Tree can call the "run" method on the root Piece. This transfers agency to the root Piece and brings the program out of the Methodological layer.
+After all three steps have been completed successfully, the program can call the "run" method on the root Piece. This transfers agency to the root Piece and brings the program out of the Methodological layer.
 
 # Field Summary
 
