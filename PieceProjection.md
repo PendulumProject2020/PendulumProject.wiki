@@ -2,6 +2,8 @@ Version: 0.1.9+
 
 `public class PieceProjection`
 
+This class belongs to the **Methodological layer**.
+
 A PieceProjection instance is a "projection", or "drawing", of a Piece subclass. What a PieceProjection instance is to a Piece subclass is what the word "apple" written on a piece of paper is to the concept of an apple. While the Piece class is the central aspect of the Piece-Slot model, it cannot implement the piece-to-slot assembly process on its own. An attempt to implement this without the PieceProjection class would involve setting slots and occupants as static fields. However, the static fields of Piece subclasses are meant for aspects on the metaphysical/tangible layer, rather than for aspects on the methodological layer. That is, they are _the contents of a book, not the shape/dimensions of the book_.
 
 A PieceProjection instance serves the purpose of encapsulating a Piece subclass and materializing slots and occupants in the form of instance variables. It is the primary target of operations for the PieceTreeCompiler class. During Piece Tree assembly, the PieceTreeCompiler will first materialize each Piece subclass into a PieceProjection instance, and then perform the assembly using the PieceProjection instances.
