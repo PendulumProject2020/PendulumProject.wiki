@@ -2,6 +2,8 @@ Version: 0.1.9+
 
 `public class MethodPiece extends Piece`
 
+This class belongs to the **Methodological layer**.
+
 One of the two direct subclasses of the Piece class. The MethodPiece subclasses do not allow objects to be created under them. They serve to facilitate processes.
 
 # Method Summary
