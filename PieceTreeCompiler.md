@@ -5,6 +5,13 @@ Version: 0.1.9+
 This class belongs to the `main` package.
 This class belongs to the **Methodological layer**.
 
+The PieceTreeCompiler class carries out Piece Tree assembly in three steps:
+ADD: The PieceTreeCompiler must first recognize the Piece subclasses it needs to assimilate. In this step, the static methods findAndAddObjectPieces and findAndAddMethodPieces are called with the full names of the classes. These methods will find the classes based on their names, add the classes to a list, create a map between simple class names and class objects, and create Piece projections encapsulating the Piece subclasses.
+LOAD: Based on the available Piece bodies and slots, the PieceTreeCompiler assembles a Piece Tree from a root Piece. Each time it joins a PieceProjection onto the Piece Tree, it will only allow the PieceProjection to stay on the Piece Tree if it successfully fills all its slots (i.e. a depth-first search that must succeed at every step in order to continue). After all regular slots are filled up, it will try to assimilate leftover Piece projections by fitting them to mega-slots of Piece projections on the Piece Tree.
+ACTIVATE: The PieceTreeCompiler iterates through the Piece projections on the Piece Tree. For each such Piece projection, the PieceTreeCompiler checks that all its dependent Piece subclasses have projections on the Piece Tree. This condition must be satisfied for all Piece projections on the Piece Tree.
+
+After all three steps have been completed successfully, the Piece Tree can call the "run" method on the root Piece. This transfers agency to the root Piece and brings the program out of the Methodological layer.
+
 # Field Summary
 
 `private static ArrayList<Class<Piece>> objectPieceList`
