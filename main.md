@@ -6,7 +6,7 @@ This package belongs mainly to the **Methodological layer**.
 
 The `main` package contains the Piece-Slot architecture and some helper classes.
 
-The following classes have their own entries on this wiki:
+Classes with their own entries on this wiki:
 * Piece
 * ObjectPiece
 * MethodPiece
