@@ -85,24 +85,45 @@ Checks whether this object has the necessary conditions to fit to the mega-slot 
 
 ## Getters and Setters
 `public Class<Piece> getOrigin()`
+
 `public void setOrigin(Class<Piece> origin)`
+
 `public PieceProjection getHostPiece()`
+
 `public void setHostPiece(PieceProjection hostPiece)`
+
 `public String getHostSlot()`
+
 `public void setHostSlot(String hostSlot)`
+
 `public Map<String, Integer> getFreeObjectSlots()`
+
 `public void setFreeObjectSlots(Map<String, Integer> freeObjectSlots)`
+
 `public Map<String, Integer> getFreeMethodSlots()`
+
 `public void setFreeMethodSlots(Map<String, Integer> freeMethodSlots)`
+
 `public Map<String, ArrayList<PieceProjection> > getOccupiedObjectSlots()`
+
 `public void setOccupiedObjectSlots(Map<String, ArrayList<PieceProjection> > occupiedObjectSlots)`
+
 `public Map<String, ArrayList<PieceProjection> > getOccupiedMethodSlots()`
+
 `public void setOccupiedMethodSlots(Map<String, ArrayList<PieceProjection> > occupiedMethodSlots)`
+
 `public ArrayList<PieceProjection> getObjectMegaSlot()`
+
 `public void setObjectMegaSlot(ArrayList<PieceProjection> objectMegaSlot)`
+
 `public ArrayList<PieceProjection> getMethodMegaSlot()`
+
 `public void setMethodMegaSlot(ArrayList<PieceProjection> methodMegaSlot)`
+
 `public ArrayList<SlotPath> getPossibleFits()`
+
 `public void setPossibleFits(ArrayList<SlotPath> possibleFits)`
+
 `public ArrayList<String> getDependentPieceNames()`
+
 `public void setDependentPieceNames(ArrayList<String> dependentPieceNames)`
