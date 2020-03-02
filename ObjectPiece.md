@@ -61,6 +61,8 @@ Returns the instance-specific DataSet associated with dataSetName.
 `public void setDataSet(String dataSetName, DataSet dataSet)`
 Sets dataSet as the instance-specific DataSet associated with dataSetName.
 
+## Getters and Setters
+
 `public Map<Class<Piece>, DataSet> getPieceSpecificDataSets()`
 Returns the value of the pieceSpecificDataSets field.
 
