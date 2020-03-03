@@ -2,7 +2,7 @@ Version: 0.1.9+
 
 `public class Piece`
 
-This class belongs to the `[main](https://github.com/PendulumProject2020/PendulumProject/wiki/main)` package.
+This class belongs to the `main` package.
 This class belongs to the **Methodological layer**.
 
 The **Piece** class is the central part of the Piece-Slot model. Each Piece subclass is a component of code that can be freely attached, detached, or replaced from the body of the program. The Piece subclasses are the primary building blocks of the project, and almost every class outside the Methodological layer itself is a Piece subclass. Each Piece subclass has two components: the **Body** and the **Slots**. In order to become assimilated as part of the program, a Piece subclass is to, using a **[PieceProjection](https://github.com/PendulumProject2020/PendulumProject/wiki/PieceProjection)** instance as a proxy, occupy a slot with its body. 
