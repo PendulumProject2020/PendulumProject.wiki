@@ -7,9 +7,9 @@ This package belongs mainly to the **Methodological layer**.
 The `main` package contains the Piece-Slot architecture and some helper classes.
 
 Classes with their own entries on this wiki:
-* Piece
-* ObjectPiece
-* MethodPiece
+* [Piece](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece)
+* [ObjectPiece](https://github.com/PendulumProject2020/PendulumProject/wiki/ObjectPiece)
+* [MethodPiece](https://github.com/PendulumProject2020/PendulumProject/wiki/MethodPiece)
 * PieceProjection
 * PieceTreeCompiler
 * DataSet
