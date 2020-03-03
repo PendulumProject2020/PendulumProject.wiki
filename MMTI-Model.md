@@ -2,7 +2,7 @@ Version: 0.1.9+
 
 The aspects of this project are categorized into four **layers** – the **Methodological** layer, the **Metaphysical** layer, the **Tangible** layer, and the **Interactive** layer.
 
-The purpose of the Methodological layer is to help the developer form a pattern of making decisions, understand the dependencies between classes and specific versions of classes, as well as create a flexible development environment. At the heart of the Methodological layer is the **Piece-Slot** model, which allows editing of code component-wise and avoiding extensive changes to parts of the code outside the component.
+The purpose of the Methodological layer is to help the developer form a pattern of making decisions, understand the dependencies between classes and specific versions of classes, as well as create a flexible development environment. At the heart of the Methodological layer is the **[Piece-Slot](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece)** model, which allows editing of code component-wise and avoiding extensive changes to parts of the code outside the component.
 
 The Metaphysical layer decides the properties of objects, the behaviors resultant from these properties, and the relationship between properties. Examples of aspects belonging to the Metaphysical layer include the **Epifyte** model, which is an implementation of metaphysical relations, as well as the **Chronos** piece, which facilitates round-based execution.
 
