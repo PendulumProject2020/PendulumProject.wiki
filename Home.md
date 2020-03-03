@@ -5,7 +5,6 @@ Welcome to the PendulumProject wiki.
 
 **Methodological layer**
 * [main package](https://github.com/PendulumProject2020/PendulumProject/wiki/main)
-
 * [Piece class](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece)
 * [ObjectPiece class](https://github.com/PendulumProject2020/PendulumProject/wiki/ObjectPiece)
 * [MethodPiece class](https://github.com/PendulumProject2020/PendulumProject/wiki/MethodPiece)
@@ -14,3 +13,9 @@ Welcome to the PendulumProject wiki.
 * [DataSet class](https://github.com/PendulumProject2020/PendulumProject/wiki/DataSet)
 * [SlotPath class](https://github.com/PendulumProject2020/PendulumProject/wiki/SlotPath)
 * [World class](https://github.com/PendulumProject2020/PendulumProject/wiki/World)
+
+**Metaphysical layer**
+
+**Tangible layer**
+
+**Interactive layer**
