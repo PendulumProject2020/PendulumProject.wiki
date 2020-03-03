@@ -4,13 +4,13 @@ Welcome to the PendulumProject wiki.
 * [MMTI Model](https://github.com/PendulumProject2020/PendulumProject/wiki/MMTI-Model)
 
 **Methodological layer**
-* [main](https://github.com/PendulumProject2020/PendulumProject/wiki/main)
+* [main package](https://github.com/PendulumProject2020/PendulumProject/wiki/main)
 
-* [Piece](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece)
-* [ObjectPiece](https://github.com/PendulumProject2020/PendulumProject/wiki/ObjectPiece)
-* [MethodPiece](https://github.com/PendulumProject2020/PendulumProject/wiki/MethodPiece)
-* [PieceProjection](https://github.com/PendulumProject2020/PendulumProject/wiki/PieceProjection)
-* [PieceTreeCompiler](https://github.com/PendulumProject2020/PendulumProject/wiki/PieceTreeCompiler)
-* [DataSet](https://github.com/PendulumProject2020/PendulumProject/wiki/DataSet)
-* [SlotPath](https://github.com/PendulumProject2020/PendulumProject/wiki/SlotPath)
-* [World](https://github.com/PendulumProject2020/PendulumProject/wiki/World)
+* [Piece class](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece)
+* [ObjectPiece class](https://github.com/PendulumProject2020/PendulumProject/wiki/ObjectPiece)
+* [MethodPiece class](https://github.com/PendulumProject2020/PendulumProject/wiki/MethodPiece)
+* [PieceProjection class](https://github.com/PendulumProject2020/PendulumProject/wiki/PieceProjection)
+* [PieceTreeCompiler class](https://github.com/PendulumProject2020/PendulumProject/wiki/PieceTreeCompiler)
+* [DataSet class](https://github.com/PendulumProject2020/PendulumProject/wiki/DataSet)
+* [SlotPath class](https://github.com/PendulumProject2020/PendulumProject/wiki/SlotPath)
+* [World class](https://github.com/PendulumProject2020/PendulumProject/wiki/World)
