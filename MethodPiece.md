@@ -5,7 +5,7 @@ Version: 0.1.9+
 This class belongs to the `main` package.
 This class belongs to the **Methodological layer**.
 
-One of the two direct subclasses of the Piece class. The MethodPiece subclasses do not allow objects to be created under them. They serve to facilitate processes.
+One of the two direct subclasses of the [Piece](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece) class. The MethodPiece subclasses do not allow objects to be created under them. They serve to facilitate processes.
 
 # Method Summary
 `public static void executeProcess(String processName)`
