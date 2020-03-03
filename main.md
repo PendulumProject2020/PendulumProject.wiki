@@ -14,7 +14,7 @@ Classes with their own entries on this wiki:
 * [PieceTreeCompiler](https://github.com/PendulumProject2020/PendulumProject/wiki/PieceTreeCompiler)
 * [DataSet](https://github.com/PendulumProject2020/PendulumProject/wiki/DataSet)
 * [SlotPath](https://github.com/PendulumProject2020/PendulumProject/wiki/SlotPath)
-* World
+* [World](https://github.com/PendulumProject2020/PendulumProject/wiki/World)
 
 Miscellaneous classes:
 * Pair
