@@ -1,1 +1,1 @@
-`public class 克拉斯`
+`public class`
