@@ -4,6 +4,7 @@ Welcome to the PendulumProject wiki.
 * [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
 
 **Methodological Overview**
+* [Methodological Considerations](https://github.com/PendulumProject2020/PendulumProject/wiki/Methodological-Considerations)
 * [MMTI Model](https://github.com/PendulumProject2020/PendulumProject/wiki/MMTI-Model)
 
 **Methodological layer**
