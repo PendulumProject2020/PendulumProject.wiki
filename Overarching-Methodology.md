@@ -1,3 +1,5 @@
+This article is about the **Methodological Layer**.
+
 Noting the fact that conventional methodologies in psychology and social sciences are scientifically questionable, this project employs the use of relatively new methods - agent-based modelling, simulated experiments, and abductive reasoning. Below is an overview of the overarching methodologies in this project:
 
 ![](https://1.bp.blogspot.com/-zqHZX-OEU_w/Xnc1DT4wOpI/AAAAAAAAAA0/YZGz_IiJfe0Vfqvde4x_JvhJ167aNpu6ACLcBGAsYHQ/s1600/2020-03-22.png)
