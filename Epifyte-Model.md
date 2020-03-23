@@ -14,5 +14,10 @@ There are many important thought experiments in the philosophy of mind that are 
 
 It appears that the metaphysical model that I have constructed for my work of fiction does provide an elegant explanation to this: Firstly, the body, as a physical object, must be able to interact with the physical world and other physical objects. The proper way to describe this according to my model is that the body binds to space-time, which other physical objects also bind to. Whenever two objects are connected by a chain of binding links, it is possible for one to influence the other. According to my model, when two physical objects interact, it is not because they are physically in contact, but because there is a chain of binding links between them through the space-time plane. Secondly, while the soul does not bind to space-time, it does bind to the brain, which is part of the body. As such, it is connected by binding links to the rest of the physical world.
 
-Below is an illustration:
+Below is an illustration. The light blue arrows indicate binding.
+
 ![](https://1.bp.blogspot.com/-fejytjg8WPc/XnhwBNuYguI/AAAAAAAAABY/dK-yL8BKC78VZYXPatlzS10Rv3W9tD_VQCLcBGAsYHQ/s1600/2020-03-23-B.png)
+
+Since my model managed to answer some important questions, I realized that its use may extend well beyond my fictional work. I could see a lot of potential in using it for this project, so I did that. However, there is an important difference between this metaphysics theory and other metaphysics theories. While most of metaphysics theories seek and claim to accurately describe _our_ reality, and try to prove that that is the case, this theory does not. Instead, this theory merely seeks to be a _model_ of reality.
+
+While this theory was conceived way before this start of this project, the name "Epifyte" was only thought of during the project. It is an alternate spelling of the word "Epiphyte", which refers to a plant that grows on the surface of other plants, a metaphor of my idea of "binding". At first, I wanted to name it "Matryoshka", but I realized that while it is logically similar to my idea, it is not a good visualization of "binding" since the direction of focus goes from outside to inside, instead of from bottom to top.
