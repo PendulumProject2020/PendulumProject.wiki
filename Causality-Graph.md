@@ -1,3 +1,5 @@
+This article is about the **Metaphysical layer**.
+
 The Causality Graph is a planned feature involved in the decision-making algorithm. This is a simple illustration of the mechanisms of the Causality Graph:
 
 ![](https://1.bp.blogspot.com/-PEJ8CT9CS9M/XnhDzblhPVI/AAAAAAAAABM/5rmzeA3kyxkgOHHtRf-Yl_vTlqn_Sr7UwCLcBGAsYHQ/s1600/2020-03-23.png)
