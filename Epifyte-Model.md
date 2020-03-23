@@ -20,8 +20,8 @@ Below is an illustration. The light blue arrows indicate binding.
 
 Since my model managed to answer some important questions, I realized that its use may extend well beyond my fictional work. I could see a lot of potential in using it for this project, so I did that. However, there is an important difference between this metaphysics theory and other metaphysics theories. While most of metaphysics theories seek and claim to accurately describe _our_ reality, and try to prove that that is the case, this theory does not. Instead, this theory merely seeks to be a _model_ of reality.
 
-While this theory was conceived way before this start of this project, the name "Epifyte" was only thought of during the project. It is an alternate spelling of the word "Epiphyte", which refers to a plant that grows on the surface of other plants, a metaphor of my idea of "binding". At first, I wanted to name it "Matryoshka", but I realized that while it is logically similar to my idea, it is not a good visualization of "binding" since the direction of focus of the former goes from outside to inside, instead of from bottom to top like the latter.
+While this theory was conceived way before this start of this project, the name "Epifyte" was only thought of during the project. It is an alternate spelling of the word "Epiphyte", which refers to a plant that grows on the surfaces of other plants, a metaphor of my idea of "binding". At first, I wanted to name it "Matryoshka", but I realized that while it is logically similar to my idea, it is not a good visualization of "binding" since the direction of focus of the former goes from outside to inside, instead of from bottom to top like the latter.
 
-Not only can multiple epifyte bind to one epifyte, it is also possible for one epifyte to bind to multiple epifytes.
+Not only can multiple epifytes bind to one epifyte, it is also possible for one epifyte to bind to multiple epifytes.
 
 The Fairy Chess side-project is a test of the epifyte model for the purpose of familiarizing with and improving on it.
