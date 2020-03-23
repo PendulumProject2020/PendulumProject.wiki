@@ -6,6 +6,7 @@ Welcome to the PendulumProject wiki.
 **Methodological Overview**
 * [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
 * [MMTI Model](https://github.com/PendulumProject2020/PendulumProject/wiki/MMTI-Model)
+* [Causality Graph](https://github.com/PendulumProject2020/PendulumProject/wiki/Causality-Graph)
 
 **Methodological layer**
 * [main package](https://github.com/PendulumProject2020/PendulumProject/wiki/main)
