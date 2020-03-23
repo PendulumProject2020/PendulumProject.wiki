@@ -9,3 +9,9 @@ The approach here is similar to what is used in Machine Learning: Try out differ
 But what will be changed in this project will be more than just parameters. Below is an example of the range of things that can be changed:
 
 ![](https://1.bp.blogspot.com/-hE_u65YCFts/Xnc9UIHIuZI/AAAAAAAAABA/3pzcDd3M4UgMQMv4pwBxU0i2vVUA213KgCLcBGAsYHQ/s1600/2020-03-22-B.png)
+
+The Piece-Slot architecture is what allows you to replace something in the middle of the pyramid without the layers above collapsing. In the above pyramid diagram, the occupant of a layer is a simplified representation of a Piece, while the layer in the sense of a "physical location" in the pyramid is a simplified representation of a Slot.
+
+The Piece-Slot architecture is something like a multidimensional pyramid, but the notion is even more general than that. But this is a pretentious way to describe it - the Piece-Slot architecture is best visualized as a tree.
+
+The Piece-Slot architecture has the potential of enabling multi-layer optimization of the agent model through a Tree Search, but this would be a rather advanced feature, and much needs to be done before this is even planned.
