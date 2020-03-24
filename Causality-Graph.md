@@ -4,7 +4,7 @@ The Causality Graph is a planned feature involved in the decision-making algorit
 
 ![](https://1.bp.blogspot.com/-PEJ8CT9CS9M/XnhDzblhPVI/AAAAAAAAABM/5rmzeA3kyxkgOHHtRf-Yl_vTlqn_Sr7UwCLcBGAsYHQ/s1600/2020-03-23.png)
 
-There are two types of causality arrows: Enhancement and Inhibition. An enhancement arrow from A to B implies that "more A => more B" as well as "less A => less B". An inhibition arrow from A to B implies that "more A => less B" as well as "less A => more B".
+There are two types of [causality](https://en.wikipedia.org/wiki/Causality) arrows: Enhancement and Inhibition. An enhancement arrow from A to B implies that "more A => more B" as well as "less A => less B". An inhibition arrow from A to B implies that "more A => less B" as well as "less A => more B".
 
 Enhancement arrows are colored red, while inhibition arrows are colored green.
 
