@@ -6,7 +6,7 @@ The reason why I chose to test the model using a game is that games tend to both
 
 A typical chess game setup modeled using epifytes is illustrated below. It should be read from bottom to top. A light blue arrow from A to B represents that A binds to B.
 
-![](https://1.bp.blogspot.com/-5QfbDbTo2Ac/Xnl4L-Wh_wI/AAAAAAAAABk/ANhx3blkSNA1JC64D5YMTccVUqyECbi9gCLcBGAsYHQ/s1600/2020-03-24.png)
+![](https://1.bp.blogspot.com/-nFgYtlYGKcg/XnmU_PbsotI/AAAAAAAAABw/kMkyVr96dPYmZOc6rbNsQqE77unR4M_fgCLcBGAsYHQ/s1600/2020-03-24.png)
 
 In the below explanation, in the case where the board is a square board, we denote the side length of the board (in terms of the number of cells) as N. 
 
