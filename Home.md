@@ -11,6 +11,7 @@ Welcome to the PendulumProject wiki.
 * [Causality Graph](https://github.com/PendulumProject2020/PendulumProject/wiki/Causality-Graph)
 
 **Methodological layer**
+* [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
 * [main package](https://github.com/PendulumProject2020/PendulumProject/wiki/main)
 * [Piece class](https://github.com/PendulumProject2020/PendulumProject/wiki/Piece)
 * [ObjectPiece class](https://github.com/PendulumProject2020/PendulumProject/wiki/ObjectPiece)
@@ -22,7 +23,10 @@ Welcome to the PendulumProject wiki.
 * [World class](https://github.com/PendulumProject2020/PendulumProject/wiki/World)
 
 **Metaphysical layer**
+* [Epifyte Model](https://github.com/PendulumProject2020/PendulumProject/wiki/Epifyte-Model)
+* [Epifyte class](https://github.com/PendulumProject2020/PendulumProject/wiki/Epifyte)
 
 **Tangible layer**
+* [Fairy Chess Side-Project](https://github.com/PendulumProject2020/PendulumProject/wiki/Fairy-Chess-Side-Project)
 
 **Interactive layer**
