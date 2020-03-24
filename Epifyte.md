@@ -4,7 +4,7 @@ Version: 0.1.9+
 
 This class belongs to the `fairyChessPack1` package. This class belongs to the **Metaphysical** layer.
 
-### Piece Properties:
+Piece Properties:
 * Possible Fits: `Chronos-Agent/_OBJECTMEGASLOT`
 * Method Piece Slots: `"BINDINGVALIDITYEVALUATORSLOT", "DETACHMENTVALIDITYEVALUATORSLOT", "EVENTINTERPRETERSLOT"`
 * Object Piece Slots: `(none)`
