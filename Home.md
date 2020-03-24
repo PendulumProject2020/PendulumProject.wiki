@@ -7,6 +7,7 @@ Welcome to the PendulumProject wiki.
 * [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
 * [MMTI Model](https://github.com/PendulumProject2020/PendulumProject/wiki/MMTI-Model)
 * [Epifyte Model](https://github.com/PendulumProject2020/PendulumProject/wiki/Epifyte-Model)
+* [Fairy Chess Side-Project](https://github.com/PendulumProject2020/PendulumProject/wiki/Fairy-Chess-Side-Project)
 * [Causality Graph](https://github.com/PendulumProject2020/PendulumProject/wiki/Causality-Graph)
 
 **Methodological layer**
