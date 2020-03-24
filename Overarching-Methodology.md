@@ -4,7 +4,7 @@ Noting the fact that conventional methodologies in psychology and social science
 
 ![](https://1.bp.blogspot.com/-zqHZX-OEU_w/Xnc1DT4wOpI/AAAAAAAAAA0/YZGz_IiJfe0Vfqvde4x_JvhJ167aNpu6ACLcBGAsYHQ/s1600/2020-03-22.png)
 
-Realistic outcomes are what would actually happen in real life. For example, if a brutal totalitarian regime takes over a country and people become genuinely happy, that would contradict what is usually the case. Hence, if the simulated outcome is such a situation, it is likely that some amendments would have to be made to the agent model.
+Realistic outcomes are what would actually happen in real life. For example, if [a brutal totalitarian regime](https://tvtropes.org/pmwiki/pmwiki.php/Main/TheEmpire) takes over a country and people become genuinely happy, that would contradict what is usually the case. Hence, if the simulated outcome is such a situation, it is likely that some amendments would have to be made to the agent model.
 
 The approach here bears resemblance to what is used in [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Try out different parameters/models -> Select the one whose outcomes match best with known results -> Use that to predict outcomes for new situations
 
