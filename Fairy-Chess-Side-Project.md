@@ -2,7 +2,7 @@ This article is about the **Tangible layer**.
 
 The Fairy Chess side-project serves as a test to the [Epifyte model](https://github.com/PendulumProject2020/PendulumProject/wiki/Epifyte-Model) and demonstrates its range of uses.
 
-The reason why I chose to test the model using a game is that games tend to both allow and inspire a large variety of mechanisms, hence serving as a good means to test the flexibility of the model. I chose fairy chess in particular because of my interest in designing board games, which originated from the time when I was enthusiastic about gaming and game-making but still did not know programming - which is required for games with automated mechanisms.
+The reason why I chose to test the model using a game is that games tend to both allow and inspire a large variety of mechanisms, hence serving as a good means to test the flexibility of the model. I chose [fairy chess](https://en.wikipedia.org/wiki/Fairy_chess) in particular because of my interest in designing board games, which originated from the time when I was enthusiastic about gaming and game-making but still did not know programming - which is required for games with automated mechanisms.
 
 A typical chess game setup modeled using epifytes is illustrated below. It should be read from bottom to top. A light blue arrow from A to B represents that A binds to B.
 
