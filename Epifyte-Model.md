@@ -49,3 +49,16 @@ You -> The epifyte to which the information request is directed at
 The friends -> A stack of epifyte modifiers binding to the above-mentioned epifyte
 
 The epifyte to which the information request is directed at does not give an answer or an output. Instead, it will rely on the epifyte modifiers binding to it.
+
+Epifyte modifiers can be attached separately instead of as a stack, but the stack structure is preferred if we want to ensure that there is a fixed sequence of invocation. When there are multiple epifyte modifiers attached separately to a single epifyte, they will be contained in an ArrayList. The information propagation will be done as a Depth-First Search starting from the first element in the list. Below is an illustration:
+
+![](https://1.bp.blogspot.com/-r7GMGz2fir0/Xnq-v8qH8QI/AAAAAAAAAB8/gD7Ul7ql7b8ll8ep7CxUn0s7xKVu3zO2QCLcBGAsYHQ/s1600/2020-03-25.png)
+
+Note:
+
+1. This diagram shows the binding relations of epifyte modifiers (which, note, are all also epifytes). Each circle represents an epifyte and each blue arrow represents binding. Every epifyte here other than the one at the bottom (which is the recipient of the information request) is an epifyte modifier. There is a special ArrayList (an instance field of each epifyte) that contains all the epifyte modifiers binding to it and leaves out all the non-modifier epifytes. A non-modifier epifyte is not capable of handling or propagating information.
+2. Among the epifyte modifiers binding to the same epifyte, left-right direction indicates the position in the said ArrayList. That is, the order is fixed.
+3. The program will carry out a Depth-First Search starting from the element zero of this ArrayList. There is a single object encapsulating the information that is passed, and each epifyte modifier modifies this object if it has the job of doing so, or pass it down as it is if that is not its job.
+4. The numbers represent the order in which the epifyte modifiers are called. The origin of the propagation, that is, the recipient of the information request, does not handle the request on its own even if it is also an epifyte modifier.
+5. Note that each epifyte above 13 and 16 are called twice. That is because the request passes through 13 once and also through 16 once. Generally, we try to avoid binding epifyte modifiers in such a manner.
+6. There are two ways to respond to the possibility of there being a directed cycle. We either try to avoid having a directed cycle in the first place, or we avoid the program crash with the help of an information propagation permission judge.
