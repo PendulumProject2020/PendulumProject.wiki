@@ -1,4 +1,4 @@
-**Note: this document was written close to the beginning of the project, so some motivations and methodologies may be outdated.**
+**Note: this document was written on 2019-12-01 (close to the very beginning of the project), so some motivations and methodologies may be outdated.**
 
 # Introducing the PendulumProject
 
