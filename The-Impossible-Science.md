@@ -30,4 +30,4 @@ Yet I do not claim that the development of psychology was in vain. It is certain
 
 A main reason why the black box of Psychology obstructs our pursuit to such great extents is that psychological objects, unlike physical objects, do not have measurable quantities. In addition, since the participant in an psychological experiment or measurement cannot purge themselves of the knowledge of them participating in the experiment or measurement, attempts to circumvent the problem of measurements by the means of [operationalization](https://en.wikipedia.org/wiki/Operationalization) or cultivating self-awareness are susceptible to [Observer's Paradox](https://en.wikipedia.org/wiki/Observer%27s_paradox).
 
-Given all these hindrances, how can we ever hope to bring Psychology onto the secure path of a science? Hence, I dub the study of Psychology "The Impossible Science".
+Given all these hindrances, how can we ever hope to bring Psychology onto the secure path of a science? Hence I dub the study of Psychology "The Impossible Science".
