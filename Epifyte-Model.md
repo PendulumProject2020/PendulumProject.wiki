@@ -50,7 +50,7 @@ The friends -> A stack of epifyte modifiers binding to the above-mentioned epify
 
 The epifyte to which the information request is directed at does not give an answer or an output. Instead, it will rely on the epifyte modifiers binding to it.
 
-Epifyte modifiers can be attached separately instead of as a stack, but the stack structure is preferred if we want to ensure that there is a fixed sequence of invocation. When there are multiple epifyte modifiers attached separately to a single epifyte, they will be contained in an ArrayList. The information propagation will be done as a Depth-First Search starting from the first element in the list. Below is an illustration:
+Epifyte modifiers can be attached separately instead of as a stack, but the stack structure is preferred if we want to ensure that there is a fixed sequence of invocation. When there are multiple epifyte modifiers attached separately to a single epifyte, they will be contained in an [ArrayList](https://www.javatpoint.com/java-arraylist). The information propagation will be done as a [Depth-First Search](https://en.wikipedia.org/wiki/Depth-first_search) starting from element zero. Below is an illustration:
 
 ![](https://1.bp.blogspot.com/-r7GMGz2fir0/Xnq-v8qH8QI/AAAAAAAAAB8/gD7Ul7ql7b8ll8ep7CxUn0s7xKVu3zO2QCLcBGAsYHQ/s1600/2020-03-25.png)
 
