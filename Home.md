@@ -2,6 +2,7 @@ Welcome to the PendulumProject wiki.
 
 **Motivational Overview**
 * [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
+* [The PendulumProject Initiative](https://github.com/PendulumProject2020/PendulumProject/wiki/The-PendulumProject-Initiative)
 
 **Methodological Overview**
 * [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
