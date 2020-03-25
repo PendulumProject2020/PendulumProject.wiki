@@ -100,7 +100,7 @@ In order to expand the scope as far as possible, making mods to add in contents 
 
 ## Relations with Other Major Fields
 
-Other than Computer Science and Sociology, the PendulumProject have been observed to have potential influences from or on the following fields:
+Other than Computer Science and Sociology, the PendulumProject has been observed to have potential influences from or on the following fields:
 
 ### Philosophy
 
