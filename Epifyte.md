@@ -19,3 +19,52 @@ The Epifyte is a highly flexible object, allowing the modification and different
 
 As well as one more type of Epifyte that has yet to be programmed:
 * The EpifyteTrap, which reacts to events such as binding and unbinding.
+
+# Field Summary
+
+`private String label`
+A name given to the Epifyte, used to identify it. Usually not required.
+
+`private ArrayList<String> tags`
+Tags specifying what kind of Epifyte this is. Used by other epifytes to find the one relevant to some situation.
+
+`private ArrayList<Epifyte> upper`
+The collection of all Epifytes binding to this Epifyte.
+
+`private ArrayList<EpifyteModifier> upperModifiers`
+The collection of all EpifyteModifiers binding to this Epifyte.
+
+`private ArrayList<EpifyteArm> upperArms`
+The collection of all EpifyteArms binding to this Epifyte.
+
+`private ArrayList<Epifyte> lower`
+The collection of all Epifytes that this Epifyte binds to.
+
+`private BindingRequesterJudge bindingRequesterJudge`
+A functional interface that gives a trilean expression indicating whether or not this epifyte is allowed to bind to another epifyte.
+
+`private BindingRespondentJudge bindingRespondentJudge`
+A functional interface that gives a trilean expression indicating whether or not another epifyte is allowed to bind to this epifyte.
+
+`private DetachmentRequesterJudge detachmentRequesterJudge`
+A functional interface that gives a trilean expression indicating whether or not this epifyte is allowed to unbind from another epifyte.
+
+`private DetachmentRespondentJudge detachmentRespondentJudge`
+A functional interface that gives a trilean expression indicating whether or not another epifyte is allowed to unbind from this epifyte.
+
+`private CommandPropagationPermissionJudge commandPropagationPermissionJudge`
+A functional interface determining whether this epifyte propagate the command and if possible, handle it, or stop the propagation of command.
+
+`private InformationPropagationPermissionJudge informationPropagationPermissionJudge`
+A functional interface determining whether this epifyte propagate the information and if possible, handle it, or stop the propagation of information.
+
+`private static Map<String, EpifytePrototype> epifyteCreationProtocol`
+A Map that stores EpifytePrototypes, which are functional interfaces that create Epifytes.
+
+# Constructor Summary
+`public Epifyte()`
+Creates an Epifyte and sets all the functional interface fields to a default value as provided by the static methods of this class.
+
+# Method Summary
+
+## Getters and Setters
