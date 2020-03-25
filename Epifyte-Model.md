@@ -39,9 +39,13 @@ For some questions, there are multiple friends who each knows a part of the answ
 As a result of the friends helping you, you managed to answer most questions correctly and win the competition. However, everyone thinks that you are the one who answered the questions and won the competition, since you were the one who signed up for it.
 
 The analogy is as follows:
+
 The competition -> The program
-A question -> Information request
+
+A question -> An information request
+
 You -> The epifyte to which the information request is directed at
+
 The friends -> A stack of epifyte modifiers binding to the above-mentioned epifyte
 
 The epifyte to which the information request is directed at does not give an answer or an output. Instead, it will rely on the epifyte modifiers binding to it.
