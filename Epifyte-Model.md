@@ -25,3 +25,23 @@ While this theory was conceived way before this start of this project, the name 
 Not only can multiple epifytes bind to one epifyte, it is also possible for one epifyte to bind to multiple epifytes.
 
 The [Fairy Chess side-project](https://github.com/PendulumProject2020/PendulumProject/wiki/Fairy-Chess-Side-Project) is a test of the epifyte model for the purpose of familiarizing with and improving on it.
+
+# EpifyteModifier
+
+An epifyte modifier is a special kind of epifyte that facilitates a process known as "information propagation". There is a fairly clear way to visualize an information request propagation:
+
+ Imagine that you are in a competition where you have to answer questions regarding some topic. It so happens that you have no experience and are clueless about the topic, and you are unwilling to answer any of them, since there is a large point penalty for answering a question wrongly. But you find a loophole in the rules of the competition and bring a few of your friends who each knows a bit about the topic. The friends will take turns (based on a fixed sequence) to help you answer the questions. As a result of the loophole in the rules, the organizers of the competition could not stop you from doing this.
+
+For some questions, there is one friend who knows very well, while everyone else knows nothing. But since he knows it very well, he gives the right answer while all of your other friends are unable to tell you anything. You take the answer from the one friend and get the points for the question.
+
+For some questions, there are multiple friends who each knows a part of the answer, so each one builds on what the previous one has left off. On a few occasions, a friend in the later part of the sequence would correct a mistake that a friend in the earlier part of the sequence has made.
+
+As a result of the friends helping you, you managed to answer most questions correctly and win the competition. However, everyone thinks that you are the one who answered the questions and won the competition, since you were the one who signed up for it.
+
+The analogy is as follows:
+Competition -> The program
+Question -> Information request
+You -> The epifyte to which the information request is directed at
+The friends -> A stack of epifyte modifiers binding to the above-mentioned epifyte
+
+The epifyte to which the information request is directed at does not give an answer or an output. Instead, it will rely on the epifyte modifiers binding to it.
