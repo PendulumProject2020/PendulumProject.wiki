@@ -2,7 +2,7 @@ This article is a continuation of [The Impossible Science](https://github.com/Pe
 
 Noting the seeming hopelessness of leading the study of Psychology onto the secure path of a Science, I hereby propose a competing method to the standard methods used today. While this method will not make Psychology into a subject as perfect as a natural science, it will be able to partially circumvent some of its common constraints. We may have to accept, at least for now, the imperfections of Psychology in comparison with a natural science, just as we have accepted the imperfections of the natural sciences in comparison with Logic and Mathematics. 
 
-Deductive reasoning alone is sufficient for Mathematics due to its rigorous and _a priori_ nature. Natural Sciences cannot be developed as perfectly as Mathematics, and thus we have to introduce Inductive reasoning to as much as possible mend these imperfections. Psychology cannot be developed as perfectly as Natural Sciences, and thus we have to introduce a third kind of reasoning - Abductive Reasoning.
+Deductive reasoning alone is sufficient for Mathematics due to its rigorous and _a priori_ nature. Natural Sciences cannot be developed as perfectly as Mathematics, and thus we have to introduce Inductive reasoning to as much as possible mend these imperfections. Psychology cannot be developed as perfectly as the Natural Sciences, and thus we have to introduce a third kind of reasoning - Abductive Reasoning.
 
 The characteristics of the proposed method are as follows:
 
