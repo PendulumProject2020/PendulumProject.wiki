@@ -1,9 +1,11 @@
+This article is mostly about a previous, failed attempt at constructing a theory. While mistakes are to be avoided, some of the motivations have been kept. This article will explain how these motivations arose from my experiences.
+
 The motivations of this project can be traced back to the later half of 2016. This period in my life was marked by a collection of realizations and internal dialogues that were important to my life thenceforth.
 
 One of the issues that I found a dire need to resolve was the susceptibility of my belief system to personal circumstances and biases. I realized that my stances on various things from philosophical to social to aesthetic were jumping from time to time, sometimes taking the form of a swing between two extremes but never a balance. While it is not, in fact, methodological for one to force up a consistent belief system, one must ensure that the _path the belief system takes_ is consistent, that from the grand perspective, they are making an approach towards the ultimate goal instead of being led by a carrot on a stick.
 
 But in order to tell where they are and where they head to, what is a carrot on a stick and what is not, they must have either an understanding of the mechanisms of their own psychology or an understanding of the common patterns of progression of a human psychology. The former is a black box that is still mostly unpacked. The most useful tool a common individual can acquire in the hopes of analyzing it is probably self-awareness, but it only offers a limited scope of sight at any given time and is highly susceptible to Observer's Paradox.
 
-Since there is a limited amount of discoveries I can make with regards to the former, my focus from late 2016 to late 2018 had primarily been on the latter.
+Since there is a limited amount of discoveries I can make with regards to the former, my focus from late 2016 to late 2018 had primarily been on the latter. Noting my prior tendencies of changing stances between extremes and eventually coming to a balance after both extremes have been hit once
 
 ![](https://1.bp.blogspot.com/-hjB5Z2fVqsY/Xnr2DI7ROpI/AAAAAAAAACI/Neu8fJpg6-wvOXHfMt9zTuQpqsbfSpKAQCLcBGAsYHQ/s1600/2dxveh.png)
