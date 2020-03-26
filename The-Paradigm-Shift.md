@@ -7,6 +7,7 @@ Deductive reasoning alone is sufficient for Mathematics due to its rigorous and 
 The characteristics of the proposed method are as follows:
 
 1. Experiments in Psychology should be done primarily on computer programs instead of on humans.
-2. The researcher should focus their efforts on building software models that best describes psychological and sociological mechanisms, and then compare the results of the simulations against reality, amending and selecting models based on how well they match reality.
+2. Researchers following this method should focus their efforts on building software models that best describes psychological and sociological mechanisms, and then compare the results of the simulations against reality, amending and selecting models based on how well they match reality.
 3. The models should primarily be Agent-Based.
 4. Models, just like scientific theories and hypotheses, must come with explanations as to why they are true in general. A model cannot simply be a fitting of data, or else it will almost surely be an over-fit and hence useless.
+5. Changes to the model can be made on multiple layers. A researcher should be aware of the most fundamental assumptions of the model, such as that reality is subjective/objective (depending, of course, on which one of the two he/she chooses), and consider the possibility of changing these assumptions.
