@@ -1,1 +1,5 @@
+The motivations of this project can be traced back to the later half of 2016. This period in my life was marked by a collection of realizations and internal dialogues that were important to my life thenceforth.
+
+One of the issues that I found a dire need to resolve was the susceptibility of my belief system to personal circumstances and biases. I realized that my stances on various things from philosophical to social to aesthetic were jumping from time to time, sometimes taking the form of a swing between two extremes but never a balance. While it is not, in fact, methodological for one to keep a consistent belief system, one must ensure that the path the belief system takes is consistent, that from the grand perspective, it is an approach towards the ultimate goal instead of a random walk.
+
 ![](https://1.bp.blogspot.com/-hjB5Z2fVqsY/Xnr2DI7ROpI/AAAAAAAAACI/Neu8fJpg6-wvOXHfMt9zTuQpqsbfSpKAQCLcBGAsYHQ/s1600/2dxveh.png)
