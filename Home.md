@@ -6,7 +6,7 @@ As of now, **Li Yuelin** is the sole writer/editor of this wiki.
 * [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
 * [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
 * [The Paradigm Shift](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Paradigm-Shift)
-* [The PendulumProject Initiative](https://github.com/PendulumProject2020/PendulumProject/wiki/The-PendulumProject-Initiative)
+* [The Initiative](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Initiative)
 
 **Methodological Overview**
 * [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
