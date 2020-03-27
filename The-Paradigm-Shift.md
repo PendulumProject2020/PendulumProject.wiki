@@ -1,13 +1,21 @@
-This article is a continuation of [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
+This article follows from [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
 
-Noting the seeming hopelessness of leading the study of Psychology onto the secure path of a Science, I hereby propose a competing method to the standard methods used today. While this method will not make Psychology into a subject as perfect as a natural science, it will be able to partially circumvent some of its common constraints. We may have to accept, at least for now, the imperfections of Psychology in comparison with a natural science, just as we have accepted the imperfections of the natural sciences in comparison with Logic and Mathematics. 
+Noting the seeming hopelessness of leading the study of Psychology onto the secure path of a Science, I hereby propose a competing method to the standard methods used today. While this method will not make Psychology into a subject as perfect as a natural science, it will be able to partially circumvent some of its common constraints. We may have to accept, at least for now, the imperfections of Psychology in comparison with a natural science, just as we have accepted the imperfections of the natural sciences in comparison with Logic and Mathematics.
 
-Deductive reasoning alone is sufficient for Mathematics due to its rigorous and _a priori_ nature. Natural Sciences cannot be developed as perfectly as Mathematics, and thus we have to introduce Inductive reasoning to as much as possible mend these imperfections. Psychology cannot be developed as perfectly as the Natural Sciences, and thus we have to introduce a third kind of reasoning - Abductive Reasoning.
+Deductive reasoning alone is sufficient for Mathematics due to its rigorous and _a priori_ nature. Natural Sciences cannot be developed as perfectly as Mathematics, and thus we have to introduce Inductive reasoning to as much as possible mend these imperfections. Psychology cannot be developed as perfectly as the Natural Sciences, and thus we have to introduce a third kind of reasoning - Abductive Reasoning (which while used in Natural Sciences, does not have quite the level of importance as it does here).
 
 The characteristics of the proposed method are as follows:
 
 1. Experiments in Psychology should be done primarily on computer programs instead of on humans.
 2. Researchers following this method should focus their efforts on building software models that best describes psychological and sociological mechanisms, and then compare the results of the simulations against reality, amending and selecting models based on how well they match reality.
 3. The models should primarily be Agent-Based.
-4. Models, just like scientific theories and hypotheses, must come with explanations as to why they are true in general. A model cannot simply be a fitting of data, or else it will almost surely be an over-fit and hence useless.
-5. Changes to the model can be made on multiple layers. A researcher should be aware of the most fundamental assumptions of the model, such as that reality is subjective/objective (depending, of course, on which one of the two he/she chooses), and consider the possibility of changing these assumptions.
+4. Models, just like scientific theories and hypotheses, must come with explanations as to why they are true in general. A model cannot simply be a fitting of data, or else it will almost surely be an over-fit and hence of no significant value.
+5. Changes to the model can be made on multiple layers. A researcher should be aware of the most fundamental assumptions of the model, such as whether reality is subjective or objective, and consider the possibility of changing these assumptions.
+
+The proposed method gives us the following benefits:
+1. It isolates the observers (in the standard case, both the researchers and the human participants themselves; in this case, the researchers alone) from the participants (in the standard case, the human participants; in this case, the simulated agents), hence reducing Observer's Paradox from the participants' awareness of them being in an experiment as well as their self-awareness.
+2. Every internal mechanism can be recorded, either as a pattern in the program execution, or as an algorithm written by the programmer.
+3. It builds a model from a bottom-up perspective rather than from a top-down perspective, hence providing greater logical clarity.
+4. The experiment can be done at any time on any computer that has the software, and is expected to run much faster than one involving humans.
+5. It avoids potentially infringing on the privacy of people.
+6. An agent model can serve as a basis or a component of an Artificial Intelligence.
