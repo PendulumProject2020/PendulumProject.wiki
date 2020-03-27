@@ -1,6 +1,6 @@
 Welcome to the PendulumProject wiki.
 
-As of now, **Li Yuelin** is the sole editor of this wiki.
+As of now, **Li Yuelin** is the sole writer/editor of this wiki.
 
 **Motivational Overview**
 * [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
