@@ -2,8 +2,6 @@ This article follows from [The Impossible Science](https://github.com/PendulumPr
 
 Noting the seeming hopelessness of leading the study of Psychology onto the secure path of a Science, I hereby propose a competing method to the standard methods used today. While this method will not make Psychology into a subject as perfect as a natural science, it will be able to partially circumvent some of its common constraints. We may have to accept, at least for now, the imperfections of Psychology in comparison with a natural science, just as we have accepted the imperfections of the natural sciences in comparison with Logic and Mathematics.
 
-Deductive reasoning alone is sufficient for Mathematics due to its rigorous and _a priori_ nature. Natural Sciences cannot be developed as perfectly as Mathematics, and thus we have to introduce Inductive reasoning to as much as possible mend these imperfections. Psychology cannot be developed as perfectly as the Natural Sciences, and thus we have to introduce a third kind of reasoning - Abductive Reasoning (which while used in Natural Sciences, does not have quite the level of importance as it does here).
-
 The characteristics of the proposed method are as follows:
 
 1. Experiments in Psychology should be done primarily on computer programs instead of on humans.
@@ -19,3 +17,5 @@ The proposed method gives us the following benefits:
 4. The experiment can be done at any time on any computer that has the software, and is expected to run much faster than one involving humans.
 5. It avoids potentially infringing on the privacy of people.
 6. An agent model can serve as a basis or a component of an Artificial Intelligence.
+
+While I stated that this method is a "competing method" to the conventional approaches in the sense that _it is not built upon conventional approaches_, the best application of this method is **as a complement to conventional approaches**. Many theories in Psychology have already been formulated, just that they have not been made rigorous to the extent of having a code equivalent. My belief is that from a long-term perspective, what research in Psychology lacks most is not opportunities for making observations, nor theories that can to some extent explain these observations, nor people who are capable of analyzing observations and constructing theories. What it lacks most is, as I repeatedly emphasize, a systematic method of establishing the superiority of one theory over another.
