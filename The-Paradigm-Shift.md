@@ -17,6 +17,7 @@ The proposed method gives us the following benefits:
 4. The experiment can be done at any time on any computer that has the software, and is expected to run much faster than one involving humans.
 5. It avoids potentially infringing on the privacy of people.
 6. An agent model can serve as a basis or a component of an Artificial Intelligence.
+7. Running a simulation using a model that is an accurate reflection of reality will mean not only being able to explain events in the past, but also being able to predict events in the future. That is, we will gain not only hindsight, but also foresight.
 
 While I stated that this method is a "competing method" to the conventional approaches in the sense that _it is not built upon conventional approaches_, the best application of this method is **as a complement to conventional approaches**. Many theories in Psychology have already been formulated, just that they have not been made rigorous to the extent of having a code equivalent. My belief is that from a long-term perspective, what research in Psychology lacks most is not opportunities for making observations, nor theories that can to some extent explain these observations, nor people who are capable of analyzing observations and constructing theories. What it lacks most is, as I repeatedly emphasize, a systematic method of establishing the superiority of one theory over another.
 
