@@ -62,3 +62,7 @@ Note:
 4. The numbers represent the order in which the epifyte modifiers are called. The origin of the propagation, that is, the recipient of the information request, does not handle the request on its own even if it is also an epifyte modifier.
 5. Note that each epifyte above 13 and 16 are called twice. That is because the request passes through 13 once and also through 16 once. Generally, we try to avoid binding epifyte modifiers in such a manner.
 6. There are two ways to respond to the possibility of there being a [directed cycle](https://en.wikipedia.org/wiki/Cycle_(graph_theory)). We either try to avoid having a directed cycle in the first place, or we avoid the program crash with the help of an information propagation permission judge.
+
+# EpifyteArm
+
+The EpifyteArm class is a subclass of the EpifyteModifier class. The additional feature that an epifyte arm has is that it is capable of acting on a command. All epifyte modifiers can propagate commands, but only epifyte arms can act on them. The algorithm for command propagation is essentially the same as that of information propagation.
