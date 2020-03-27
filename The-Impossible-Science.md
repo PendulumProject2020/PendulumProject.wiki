@@ -1,4 +1,4 @@
-This article follows from [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
+This article follows from [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning).
 
 Disclaimer: I am not truly knowledgeable in some of the areas which I talk about under this article, so I may have misunderstood some things.
 
@@ -34,4 +34,4 @@ A main reason why the black box of Psychology obstructs our pursuit to such grea
 
 Given all these hindrances, how can we ever hope to bring Psychology onto the secure path of a science? Hence I dub the study of Psychology "The Impossible Science".
 
-The next article in the series, [The Paradigm Shift](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Paradigm-Shift) will explain my proposed method to circumvent these constraints.
+The next article in the series, [The Paradigm Shift](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Paradigm-Shift), will explain my proposed method to circumvent these constraints.
