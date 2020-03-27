@@ -1,3 +1,5 @@
+This article follows from [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
+
 Disclaimer: I am not truly knowledgeable in some of the areas which I talk about under this article, so I may have misunderstood some things.
 
 _"Whether or not the treatment of the cognitions belonging to the concern of reason travels the secure course of a science is something which can soon be judged by its success. If after many preliminaries and preparations are made, a science gets stuck as soon as it approaches its end, or if in order to reach this end it must often go back and set out on a new path; or likewise if it proves impossible for the different co-workers to achieve unanimity as to the way in which they should pursue their common aim; then we may be sure that such a study is merely groping about, that it is still far from having entered upon the secure course of a science; and it is already a service to reason if we can possibly find that path for it, even if we have to give up as futile much of what was included in the end previously formed without deliberation."_
@@ -31,3 +33,5 @@ Yet I do not claim that the development of psychology was in vain. It is certain
 A main reason why the black box of Psychology obstructs our pursuit to such great extents is that psychological objects, unlike physical objects, do not have measurable quantities. In addition, since the participant in an psychological experiment or measurement cannot purge themselves of the knowledge of them participating in the experiment or measurement, attempts to circumvent the problem of measurements by the means of [operationalization](https://en.wikipedia.org/wiki/Operationalization) or cultivating self-awareness are susceptible to [Observer's Paradox](https://en.wikipedia.org/wiki/Observer%27s_paradox).
 
 Given all these hindrances, how can we ever hope to bring Psychology onto the secure path of a science? Hence I dub the study of Psychology "The Impossible Science".
+
+The next article in the series, [The Paradigm Shift](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Paradigm-Shift) will explain my proposed method to circumvent these constraints.
