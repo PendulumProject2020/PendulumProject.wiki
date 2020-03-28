@@ -1,7 +1,5 @@
 Welcome to the PendulumProject wiki.
 
-As of now, **Li Yuelin** is the sole author/editor of all the pages on this wiki.
-
 **Motivational Overview**
 * [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
 * [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
