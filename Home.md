@@ -6,6 +6,7 @@ As of now, **Li Yuelin** is the sole author/editor of all the pages on this wiki
 * [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
 * [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
 * [The Paradigm Shift](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Paradigm-Shift)
+* [The Eye of Civilization](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Eye-of-Civilization)
 * [The Initiative](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Initiative)
 
 **Methodological Overview**
