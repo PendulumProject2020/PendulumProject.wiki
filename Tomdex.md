@@ -6,6 +6,7 @@ Series: BIO
 
 Alt names: "human-brain", "human-mind"
 
+***
 
 Entry T2
 
@@ -15,6 +16,7 @@ Series: BIO
 
 Alt names: "human-eyes", "human-eye-group"
 
+***
 
 Entry T3
 
@@ -24,6 +26,7 @@ Series: BIO
 
 Alt names: "human-ears", "human-ear-group"
 
+***
 
 Entry T4
 
@@ -33,6 +36,7 @@ Series: BIO
 
 Alt names: "human-nose"
 
+***
 
 Entry T5
 
@@ -42,6 +46,7 @@ Series: BIO
 
 Alt names: "human-mouth"
 
+***
 
 Entry T6
 
@@ -51,6 +56,7 @@ Series: BIO
 
 Alt names: "human-upper-body"
 
+***
 
 Entry T7
 
@@ -60,6 +66,7 @@ Series: BIO
 
 Alt names: "human-upper-limbs", "human-upper-limb-group"
 
+***
 
 Entry T8
 
