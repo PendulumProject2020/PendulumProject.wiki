@@ -75,3 +75,13 @@ ID: BIO-000008
 Series: BIO
 
 Alt names: "human-lower-limbs", "human-lower-limb-group"
+
+***
+
+Entry T9
+
+ID: BIO-X-000001
+
+Series: BIO
+
+Alt names: "NUWA-000001-identifier", "human"
