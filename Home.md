@@ -17,6 +17,8 @@ Welcome to the PendulumProject wiki.
 **List of Index Pages**
 * [Tomdex](https://github.com/PendulumProject2020/PendulumProject/wiki/Tomdex) (Index of Attom Species)
 * [Moldex](https://github.com/PendulumProject2020/PendulumProject/wiki/Moldex) (Index of Molacule Species)
+* [TomSeridex](https://github.com/PendulumProject2020/PendulumProject/wiki/TomSeridex) (Index of Attom Series)
+* [MolSeridex](https://github.com/PendulumProject2020/PendulumProject/wiki/MolSeridex) (Index of Molacule Series)
 
 **Methodological layer**
 * [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
