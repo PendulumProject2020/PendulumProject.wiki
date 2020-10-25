@@ -43,3 +43,27 @@ Alt names: "smell-receiver"
 ID: TT-000006
 
 Alt names: "sound-producer"
+
+***
+
+### Entry TT7
+
+ID: TT-000007
+
+Alt names: "sound"
+
+***
+
+### Entry TT8
+
+ID: TT-000008
+
+Alt names: "sight"
+
+***
+
+### Entry TT9
+
+ID: TT-000009
+
+Alt names: "smell"
