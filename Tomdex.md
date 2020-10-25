@@ -114,6 +114,8 @@ Series: T-PHY
 
 Alt names: "sound-bubble", "sound"
 
+Types: TT-000007
+
 ***
 
 ### Entry T11
@@ -123,6 +125,8 @@ ID: T-SEN-000001
 Series: T-SEN
 
 Alt names: "sound-sense-bubble", "sound-sense"
+
+Types: TT-000010
 
 ***
 
@@ -134,6 +138,10 @@ Series: T-PSY
 
 Alt names: "information-bubble", "information", "info"
 
+Types: TT-000011
+
+***
+
 ### Entry T13
 
 ID: T-PHY-000002
@@ -141,6 +149,8 @@ ID: T-PHY-000002
 Series: T-PHY
 
 Alt names: "sight-bubble", "sight"
+
+Types: TT-000008
 
 ***
 
@@ -152,6 +162,8 @@ Series: T-SEN
 
 Alt names: "sight-sense-bubble", "sight-sense"
 
+Types: TT-000010
+
 ***
 
 ### Entry T15
@@ -162,6 +174,8 @@ Series: T-PHY
 
 Alt names: "smell-bubble", "smell"
 
+Types: TT-000009
+
 ***
 
 ### Entry T16
@@ -171,5 +185,7 @@ ID: T-SEN-000003
 Series: T-SEN
 
 Alt names: "smell-sense-bubble", "smell-sense"
+
+Types: TT-000010
 
 ***
