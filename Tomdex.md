@@ -195,3 +195,25 @@ Alt names: "smell-sense-bubble", "smell-sense"
 Types: TT-000010
 
 ***
+
+### Entry T17
+
+ID: T-GEOLANG-ENG-000001
+
+Series: T-GEOLANG
+
+Alt names: "noun", "geo-eng-noun"
+
+Types: TT-000012, TT-000013
+
+***
+
+### Entry T18
+
+ID: T-GEOLANG-ENG-000002
+
+Series: T-GEOLANG
+
+Alt names: "verb", "geo-eng-verb"
+
+Types: TT-000012, TT-000013
