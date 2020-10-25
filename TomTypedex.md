@@ -67,3 +67,11 @@ Alt names: "sight"
 ID: TT-000009
 
 Alt names: "smell"
+
+***
+
+### Entry TT10
+
+ID: TT-000010
+
+Alt names: "sense"
