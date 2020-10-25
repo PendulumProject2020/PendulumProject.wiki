@@ -10,7 +10,7 @@ Alt names: "human"
 
 ID: TT-000002
 
-Alt names: "organ", "body-part"
+Alt names: "body-part"
 
 ***
 
