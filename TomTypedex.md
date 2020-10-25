@@ -83,3 +83,19 @@ Alt names: "sense"
 ID: TT-000011
 
 Alt names: "info"
+
+***
+
+### Entry TT12
+
+ID: TT-000012
+
+Alt names: "geolang"
+
+***
+
+### Entry TT13
+
+ID: TT-000013
+
+Alt names: "geo-eng"
