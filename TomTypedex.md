@@ -75,3 +75,9 @@ Alt names: "smell"
 ID: TT-000010
 
 Alt names: "sense"
+
+### Entry TT11
+
+ID: TT-000011
+
+Alt names: "info"
