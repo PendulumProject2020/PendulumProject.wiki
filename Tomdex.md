@@ -6,6 +6,8 @@ Series: T-BIO
 
 Alt names: "human-brain", "human-mind"
 
+Types: TT-000002
+
 ***
 
 ### Entry T2
@@ -15,6 +17,8 @@ ID: T-BIO-000002
 Series: T-BIO
 
 Alt names: "human-eyes", "human-eye-group"
+
+Types: TT-000002, TT-000004
 
 ***
 
@@ -26,6 +30,8 @@ Series: T-BIO
 
 Alt names: "human-ears", "human-ear-group"
 
+Types: TT-000002, TT-000003
+
 ***
 
 ### Entry T4
@@ -35,6 +41,8 @@ ID: T-BIO-000004
 Series: T-BIO
 
 Alt names: "human-nose"
+
+Types: TT-000002, TT-000005
 
 ***
 
@@ -46,6 +54,8 @@ Series: T-BIO
 
 Alt names: "human-mouth"
 
+Types: TT-000002, TT-000006
+
 ***
 
 ### Entry T6
@@ -55,6 +65,8 @@ ID: T-BIO-000006
 Series: T-BIO
 
 Alt names: "human-upper-body"
+
+Types: TT-000002
 
 ***
 
@@ -66,6 +78,8 @@ Series: T-BIO
 
 Alt names: "human-upper-limbs", "human-upper-limb-group"
 
+Types: TT-000002
+
 ***
 
 ### Entry T8
@@ -76,6 +90,8 @@ Series: T-BIO
 
 Alt names: "human-lower-limbs", "human-lower-limb-group"
 
+Types: TT-000002
+
 ***
 
 ### Entry T9
@@ -85,6 +101,8 @@ ID: T-BIO-X-000001
 Series: T-BIO
 
 Alt names: "NUWA-000001-identifier", "human"
+
+Types: TT-000001
 
 ***
 
@@ -115,3 +133,43 @@ ID: T-PSY-000001
 Series: T-PSY
 
 Alt names: "information-bubble", "information", "info"
+
+### Entry T13
+
+ID: T-PHY-000002
+
+Series: T-PHY
+
+Alt names: "sight-bubble", "sight"
+
+***
+
+### Entry T14
+
+ID: T-SEN-000002
+
+Series: T-SEN
+
+Alt names: "sight-sense-bubble", "sight-sense"
+
+***
+
+### Entry T15
+
+ID: T-PHY-000003
+
+Series: T-PHY
+
+Alt names: "smell-bubble", "smell"
+
+***
+
+### Entry T16
+
+ID: T-SEN-000003
+
+Series: T-SEN
+
+Alt names: "smell-sense-bubble", "smell-sense"
+
+***
