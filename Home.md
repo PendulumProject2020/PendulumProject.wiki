@@ -1,12 +1,5 @@
 Welcome to the PendulumProject wiki.
 
-**Motivational Overview**
-* [The Beginning](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Beginning)
-* [The Impossible Science](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Impossible-Science)
-* [The Paradigm Shift](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Paradigm-Shift)
-* [The Eye of Civilization](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Eye-of-Civilization)
-* [The Initiative](https://github.com/PendulumProject2020/PendulumProject/wiki/The-Initiative)
-
 **Methodological Overview**
 * [Overarching Methodology](https://github.com/PendulumProject2020/PendulumProject/wiki/Overarching-Methodology)
 * [MMTI Model](https://github.com/PendulumProject2020/PendulumProject/wiki/MMTI-Model)
